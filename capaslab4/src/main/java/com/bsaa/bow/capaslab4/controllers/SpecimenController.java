@@ -94,7 +94,7 @@ public class SpecimenController {
         SpecimenResponse data = specimenService.deleteSpecimen(id);
         return buildResponse("Specimen removed from Sheikah Slate records.", HttpStatus.OK, data, httpRequest);
     }
-    
+
     private <T> ResponseEntity<GeneralResponse<T>> buildResponse(
             String message,
             HttpStatus status,
